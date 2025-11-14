@@ -4,7 +4,7 @@
 ---
 ## 👩🏻‍💻 About Me
 Hi! I’m Hargun, a Computer Science student passionate about cybersecurity consulting and digital risk management.  
-I’m currently preparing for the CompTIA A+ and Security+ certifications while building hands-on experience in network security and risk frameworks like NIST and ISO 27001.
+I’m currently preparing for the CompTIA Security+ certification while building hands-on experience in network security and risk frameworks like NIST and ISO 27001.
 
 ---
 
