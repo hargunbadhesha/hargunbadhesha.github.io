@@ -9,8 +9,7 @@ I’m currently preparing for the CompTIA A+ and Security+ certifications while 
 ---
 
 ## 🎓 Certifications
-- Google Cybersecurity Certificate ✅  
-- CompTIA A+ *(in progress)*  
+- Google Cybersecurity Certificate ✅    
 - CompTIA Security+ *(planned)*  
 - ISO 27001 Foundation *(upcoming)*  
 
